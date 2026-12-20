@@ -7,7 +7,7 @@ name = "GameFinder"
 description.en = "Tell it what you like to play, an AI finds video games that suit you"
 description.fr = "Dis à quoi tu aimes jouer, une IA trouve les jeux vidéo qui te ressemblent"
 
-version = "0.1.0~ynh1"
+version = "0.1.1~ynh1"
 
 maintainers = ["znvcx"]
 
@@ -55,8 +55,8 @@ ram.runtime = "150M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/znvcx/gamefinder/archive/refs/tags/v0.1.0.tar.gz"
-    sha256 = "8c2c579500792e1db55ca198b4ddee10ff23e9acb9fb4396423db26587d06a73"
+    url = "https://github.com/znvcx/gamefinder/archive/refs/tags/v0.1.1.tar.gz"
+    sha256 = "39054d0d5dc07853458daecc90e316a1116a3dad49ab2cca3591f7ca8eceeac0"
     autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
